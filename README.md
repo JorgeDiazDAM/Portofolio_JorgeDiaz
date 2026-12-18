@@ -12,6 +12,7 @@ durante el curso.
 ## Contenido
 
 - UT1: Hardware y redes.
+- UT2: Instalación y mantenimiento de sistemas.
 - UT7: Aplicaciones informáticas.
 
 ## Herramientas utilizadas
