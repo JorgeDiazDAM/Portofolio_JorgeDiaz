@@ -13,6 +13,7 @@ durante el curso.
 
 - UT1: Hardware y redes.
 - UT2: Instalación y mantenimiento de sistemas.
+- UT3: proximamente
 - UT7: Aplicaciones informáticas.
 
 ## Herramientas utilizadas
